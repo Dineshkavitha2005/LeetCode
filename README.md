@@ -77,6 +77,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Dineshkavitha2005/LeetCode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0771-jewels-and-stones](https://github.com/Dineshkavitha2005/LeetCode/tree/main/0771-jewels-and-stones/) | Easy |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -186,6 +187,7 @@
 | [1528-shuffle-string](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1528-shuffle-string/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1678-goal-parser-interpretation/) | Easy |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Divide and Conquer
