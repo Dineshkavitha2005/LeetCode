@@ -50,6 +50,7 @@
 | [1732-find-the-highest-altitude](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
@@ -200,6 +201,7 @@
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Divide and Conquer
