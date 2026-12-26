@@ -204,6 +204,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2710-remove-trailing-zeros-from-a-string](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2710-remove-trailing-zeros-from-a-string/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
