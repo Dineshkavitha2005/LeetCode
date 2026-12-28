@@ -202,6 +202,7 @@
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1957-delete-characters-to-make-fancy-string](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Dineshkavitha2005/LeetCode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
