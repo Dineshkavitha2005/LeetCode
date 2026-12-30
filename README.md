@@ -179,6 +179,7 @@
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2413-smallest-even-multiple](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2469-convert-the-temperature/) | Easy |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2651-calculate-delayed-arrival-time](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [2652-sum-multiples](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2652-sum-multiples/) | Easy |
@@ -393,4 +394,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Dineshkavitha2005/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/Dineshkavitha2005/LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
 <!---LeetCode Topics End-->
